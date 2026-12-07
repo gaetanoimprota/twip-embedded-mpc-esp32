@@ -40,7 +40,9 @@ Every subsystem—mechanical structure, motor mounting, wiring, power routing, a
 | **Wheels** | 6.5 cm diameter ($R = 0.0325\text{ m}$) | Odometry resolution: ~0.55 mm/tick |
 | **Power Supply** | 3× 18650 (3.7 V) Batteries in Series (~11.1 V nominal) | Motor power rail & logic supply via L298N 5 V regulator |
 
-https://github.com/user-attachments/assets/5e5897c1-b4d3-4f4e-8e45-55dd75e14018
+<p align="center">
+  <img src="media/TWIP hardware.jpg" alt="Custom from-scratch TWIP prototype with ESP32, MPU-6050 IMU, L298N motor driver, 3x 18650 batteries, and JGA25-370 DC motors" width="75%">
+</p>
 
 ### Wiring & ESP32 Pinout
 
