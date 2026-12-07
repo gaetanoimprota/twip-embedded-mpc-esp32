@@ -13,11 +13,11 @@ https://github.com/user-attachments/assets/70e977c9-1e11-44e4-b226-4d1d59247898
 
 ## Achieved Results (MPC vs. Validated LQR Baseline)
 
-To evaluate real-world performance beyond simulation, the Implicit MPC was benchmarked on the exact same physical robot against a previously tuned and validated **200 Hz state-feedback LQR** controller. **The 100 Hz Implicit MPC decisively outperformed the LQR baseline across every dynamic metric:**
+To evaluate real-world performance beyond simulation, the Implicit MPC was benchmarked on the exact same physical robot against a previously tuned and validated **200 Hz state-feedback LQR** controller. While the cost function follows a quadratic LQR-like structure over a finite prediction horizon, the 100 Hz Implicit MPC improves transient safety and operating envelope over the 200 Hz unconstrained LQR baseline thanks to explicit constraint handling via real-time QP solving:
 
-* **Higher Safe Cruising Speed:** Reaches smooth, stable forward/reverse motion close to the physical back-EMF limit of the 170 RPM motors without stalling or losing control authority.
-* **Native Tip-Over Prevention:** A **soft pitch constraint** ($\pm 14^\circ$, `ECR = 1`) combined with hard actuator bounds ($\pm 12\text{ V}$) acts as an active safety envelope during aggressive maneuvers and external pushes, while keeping the QP solver always feasible.
-* **Zero-Jitter Real-Time Execution:** Runs deterministically at **100 Hz** on ESP32 Core 1 in 32-bit single-precision (`float`) with **zero dynamic memory allocation** and bounded QP iterations (`MaxIter = 40`).
+- **Extended Safe Operating Envelope:** Handles brisk forward/reverse commands and pushes closer to the physical speed limits of the 170 RPM gearmotors without abrupt saturation wind-up or loss of balance.
+- **Constraint-Aware Tip-Over Prevention:** Enforces hard actuator bounds (±12 V) alongside a soft pitch constraint (±14°, `ECR = 1`), preserving QP feasibility under strong disturbances and aggressive braking where an unconstrained LQR relies solely on linear feedback gains.
+- **Deterministic Embedded Loop (100 Hz):** Executes on ESP32 Core 1 in 32-bit `float` with zero dynamic memory allocation and a capped solver budget (`MaxIter = 40`), trading lower loop rate (100 Hz vs. 200 Hz) for constraint awareness.
 
 | Metric | LQR Baseline (`200 Hz`) | Implicit MPC (`100 Hz`) |
 | :--- | :--- | :--- |
