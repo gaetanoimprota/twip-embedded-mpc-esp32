@@ -41,7 +41,7 @@ Every subsystem—mechanical structure, motor mounting, wiring, power routing, a
 | **Power Supply** | 3× 18650 (3.7 V) Batteries in Series (~11.1 V nominal) | Motor power rail & logic supply via L298N 5 V regulator |
 
 <p align="center">
-  <img src="media/TWIP hardware.jpg" alt="Custom from-scratch TWIP prototype with ESP32, MPU-6050 IMU, L298N motor driver, 3x 18650 batteries, and JGA25-370 DC motors" width="75%">
+  <img src="media/TWIP hardware.jpg" alt="Custom from-scratch TWIP prototype with ESP32, MPU-6050 IMU, L298N motor driver, 3x 18650 batteries, and JGA25-370 DC motors" width="50%">
 </p>
 
 ### Wiring & ESP32 Pinout
