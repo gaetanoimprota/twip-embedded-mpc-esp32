@@ -40,7 +40,7 @@ Every subsystem—mechanical structure, motor mounting, wiring, power routing, a
 | **Wheels** | 6.5 cm diameter ($R = 0.0325\text{ m}$) | Odometry resolution: ~0.55 mm/tick |
 | **Power Supply** | 3× 18650 (3.7 V) Batteries in Series (~11.1 V nominal) | Motor power rail & logic supply via L298N 5 V regulator |
 
-<img width="1856" height="1862" alt="TWIP hardware" src="https://github.com/user-attachments/assets/5e5897c1-b4d3-4f4e-8e45-55dd75e14018" />
+https://github.com/user-attachments/assets/5e5897c1-b4d3-4f4e-8e45-55dd75e14018
 
 ### Wiring & ESP32 Pinout
 
