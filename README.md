@@ -4,7 +4,7 @@
 
 The entire mechatronic platform was **built completely from scratch**—from individual motors, sensors, power distribution, and chassis assembly up to dual-core firmware and online quadratic programming (QP) optimization.
 
-"https://github.com/user-attachments/assets/70e977c9-1e11-44e4-b226-4d1d59247898"
+https://github.com/user-attachments/assets/70e977c9-1e11-44e4-b226-4d1d59247898
 
 ## Achieved Results (MPC vs. Validated LQR Baseline)
 
