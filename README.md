@@ -16,7 +16,7 @@ To evaluate real-world performance beyond simulation, the Implicit MPC was bench
 
 | Metric | LQR Baseline (`200 Hz`) | Implicit MPC (`100 Hz`) |
 | :--- | :--- | :--- |
-| **Control Law** | Static state feedback ($u = -Kx$) | Online QP optimization (`N_p = 60, N_c = 6`) |
+| **Control Law** | Static state feedback ($u = -Kx$) | Online QP optimization (`H_p = 60, H_c = 6`) |
 | **Actuator Saturation** | Post-hoc clamping ($\pm 12\text{ V}$) | Handled natively inside the QP |
 | **Pitch Protection** | None (relies purely on gain tuning) | Soft constraint ($\pm 14^\circ$, `ECR = 1`) |
 | **High-Speed Acceleration & Braking** | Prone to overshoot and pitch oscillation | Smooth deceleration with active pitch limiting |
