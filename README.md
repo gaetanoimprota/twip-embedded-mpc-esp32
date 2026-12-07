@@ -29,7 +29,7 @@ Every subsystem—mechanical structure, motor mounting, wiring, power routing, a
 
 | Component | Specification | Role in System |
 | :--- | :--- | :--- |
-| **Microcontroller** | ESP32 (Dual-Core Xtensa LX6, 240 MHz) | Real-time MPC solver (Core 1) + Wi-Fi WebApp (Core 0) |
+| **Microcontroller** | ESP32 (Dual-Core, 240 MHz) | Real-time MPC solver (Core 1) + Wi-Fi WebApp (Core 0) |
 | **IMU Sensor** | MPU-6050 (I2C @ 400 kHz) | Pitch ($\theta$) & angular rate ($\dot{\theta}$) via complementary filter |
 | **Actuators** | 2× JGA25-370 12V DC Motors (170 RPM, 34:1) | Differential drive with quadrature Hall encoders (374 PPR) |
 | **Motor Driver** | L298N Dual H-Bridge | 8-bit PWM actuation with deadband compensation (`MIN_PWM = 48`) |
