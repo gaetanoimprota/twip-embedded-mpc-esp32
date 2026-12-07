@@ -17,7 +17,7 @@ To evaluate real-world performance beyond simulation, the Implicit MPC was bench
 * **Native Tip-Over Prevention:** A **soft pitch constraint** ($\pm 14^\circ$, `ECR = 1`) combined with hard actuator bounds ($\pm 12\text{ V}$) acts as an active safety envelope during aggressive maneuvers and external pushes, while keeping the QP solver always feasible.
 * **Zero-Jitter Real-Time Execution:** Runs deterministically at **100 Hz** on ESP32 Core 1 in 32-bit single-precision (`float`) with **zero dynamic memory allocation** and bounded QP iterations (`MaxIter = 40`).
 
-| Metric | LQR Baseline (`200 Hz`) | Implicit MPC (`100 Hz`) |
+| Metric | LQR Baseline (`200 Hz`) | MPC (`100 Hz`) |
 | :--- | :--- | :--- |
 | **Control Law** | Static state feedback ($u = -Kx$) | Online QP optimization (`N_p = 60, N_c = 6`) |
 | **Actuator Saturation** | Post-hoc clamping ($\pm 12\text{ V}$) | Handled natively inside the QP |
