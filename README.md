@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/70e977c9-1e11-44e4-b226-4d1d59247898
+
 # Two-Wheeled Inverted Pendulum (TWIP) — Custom-Built Prototype with Embedded Implicit MPC on ESP32
 
 **From raw off-the-shelf components to real-time optimal control:** this repository documents the end-to-end design, physical assembly, modeling, and deployment of a **100 Hz Implicit Model Predictive Controller (MPC)** running on an **ESP32** microcontroller via standalone C code generated with **MATLAB Coder**.
