@@ -13,7 +13,6 @@ Unlike pre-assembled educational kits, the entire mechatronic platform was **bui
 To evaluate real-world performance beyond simulation, the Implicit MPC was benchmarked on the exact same physical robot against a previously tuned and validated **200 Hz state-feedback LQR** controller. **The 100 Hz Implicit MPC decisively outperformed the LQR baseline across every dynamic metric:**
 
 * **Higher Safe Cruising Speed:** Reaches smooth, stable forward/reverse motion close to the physical back-EMF limit of the 170 RPM motors without stalling or losing control authority.
-* **Superior Braking & Non-Minimum Phase Handling:** Eliminates the pitch overshoot and "kickback" oscillations typical of linear state feedback during abrupt stops.
 * **Native Tip-Over Prevention:** A **soft pitch constraint** ($\pm 14^\circ$, `ECR = 1`) combined with hard actuator bounds ($\pm 12\text{ V}$) acts as an active safety envelope during aggressive maneuvers and external pushes, while keeping the QP solver always feasible.
 * **Zero-Jitter Real-Time Execution:** Runs deterministically at **100 Hz** on ESP32 Core 1 in 32-bit single-precision (`float`) with **zero dynamic memory allocation** and bounded QP iterations (`MaxIter = 40`).
 
